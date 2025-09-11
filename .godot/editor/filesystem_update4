@@ -8,3 +8,4 @@ res://Scenes/Tooth.tscn
 res://Scripts/Cursor.gd
 res://Scripts/Shark.gd
 res://Scripts/World.gd
+res://Scenes/Shark.tscn

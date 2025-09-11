@@ -17,7 +17,7 @@ extends Camera2D
 #  pass
 
 var smooth_zoom = zoom
-var target_zoom = Vector2(14,14)
+var target_zoom = Vector2(10,10)
 var smooth_offset = Vector2(0, 0)
 var target_offset = Vector2(0, 40)
 

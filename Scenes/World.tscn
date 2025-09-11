@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://c8h0y0tw53wvw"]
 
-[ext_resource type="PackedScene" path="res://Scenes/Shark.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://b8ypivb4i6b7u" path="res://Scenes/Shark.tscn" id="1"]
 [ext_resource type="Script" uid="uid://cnmxgxtdtispe" path="res://Scripts/World.gd" id="2"]
 [ext_resource type="PackedScene" path="res://Scenes/Cursor.tscn" id="3"]
 [ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="4"]

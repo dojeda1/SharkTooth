@@ -9,7 +9,7 @@ extends Area2D
 var is_active = false
 @export var state = "empty"
 @export var delay = 0
-@export var is_hidden = false
+@export var start_hidden = false
 
 @onready var ap = $"%AnimationPlayer"
 @onready var wiggle_ap = $"%WiggleAnimationPlayer"
@@ -34,7 +34,7 @@ var is_active = false
 func _ready():
 	ap.play(state)
 	sparkle_idle()
-	if is_hidden:
+	if start_hidden:
 		self.visible = false
 	if state != 'empty':
 		init_rot_timer.wait_time = Global.rand(5, 10)
