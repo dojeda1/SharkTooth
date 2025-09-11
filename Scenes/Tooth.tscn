@@ -344,7 +344,7 @@ libraries = {
 
 [node name="RotTimer" type="Timer" parent="Timers"]
 unique_name_in_owner = true
-wait_time = 5.0
+wait_time = 0.5
 
 [node name="BrushTimer" type="Timer" parent="Timers"]
 unique_name_in_owner = true

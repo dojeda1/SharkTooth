@@ -20,10 +20,15 @@ config/icon="res://icon.png"
 State="*res://Scripts/State.gd"
 Global="*res://Scripts/Global.gd"
 Music="*res://Scenes/Music.tscn"
+SilentWolf="*res://addons/silent_wolf/SilentWolf.gd"
 
 [display]
 
 window/stretch/mode="viewport"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/silent_wolf/plugin.cfg")
 
 [gui]
 

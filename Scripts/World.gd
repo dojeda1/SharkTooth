@@ -7,7 +7,7 @@ extends Node2D
 
 @onready var score_label = $"%ScoreLabel"
 @onready var teeth_label = $"%BadTeethLabel"
-@onready var ui = $"%Control"
+@onready var ui = $"%GameControl"
 @onready var menu = $"%MenuControl"
 @onready var dark_rect = $"%DarkRect"
 @onready var final_score_label = $"%FinalScoreLabel"
@@ -15,6 +15,9 @@ extends Node2D
 @onready var rect_timer = $"%RectTimer"
 @onready var game_over_sfx = $"%GameOverSFX"
 @onready var chomp_sfx = $"%ChompSFX"
+@onready var line_edit: LineEdit = %LineEdit
+#@onready var high_scores: VBoxContainer = %HighScores
+
 
 @onready var score_fx = $"%ScoreFX"
 @onready var cursor = $"%Cursor"
@@ -22,6 +25,7 @@ const cash_fx = preload("res://Scenes/CashFX.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	State.reset()
 	State.connect("end_game", Callable(self, "_end_game"))
 	State.connect("add_cash", Callable(self, "_add_cash"))
 	pass # Replace with function body.
@@ -63,4 +67,13 @@ func _on_Button_pressed():
 func _on_RectTimer_timeout():
 	dark_rect.visible = true
 	chomp_sfx.play()
+	pass # Replace with function body.
+
+
+func _on_submit_button_pressed() -> void:
+	var new_name = line_edit.text
+	if new_name != "":
+		print("PRESSED:", new_name)
+		SilentWolf.Scores.save_score(new_name, State.score)
+		get_tree().change_scene_to_file("res://addons/silent_wolf/Scores/Leaderboard.tscn")
 	pass # Replace with function body.
