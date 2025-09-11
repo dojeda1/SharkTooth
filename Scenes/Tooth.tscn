@@ -312,7 +312,6 @@ script = ExtResource("2")
 texture = ExtResource("1")
 offset = Vector2(0, -18)
 hframes = 15
-frame = 4
 
 [node name="SparkleSprite" type="Sprite2D" parent="."]
 position = Vector2(-8, -8)
@@ -345,7 +344,7 @@ libraries = {
 
 [node name="RotTimer" type="Timer" parent="Timers"]
 unique_name_in_owner = true
-wait_time = 0.5
+wait_time = 5.0
 
 [node name="BrushTimer" type="Timer" parent="Timers"]
 unique_name_in_owner = true

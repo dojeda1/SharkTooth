@@ -67,7 +67,7 @@ func idle():
 	rot_timer.stop()
 	ap.play("idle")
 
-func is_empty():
+func empty():
 	rot_timer.start(0)
 	ap.play("empty")
 
@@ -95,7 +95,7 @@ func rotted():
 	ap.play("rotted")
 	wiggle_ap.play("idle")
 
-func remove():
+func remove_tooth():
 	is_dead = false
 	State.pulling_teeth = false
 	State.add_bad_teeth(-1)
@@ -140,7 +140,8 @@ func clean_tooth():
 
 func pull_tooth():
 	state = "empty"
-	remove()
+	print("state", state)
+	remove_tooth()
 
 func begin_brush():
 	brush_timer.start(0)
