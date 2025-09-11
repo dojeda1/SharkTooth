@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/pickupCoin.wav-d4131a4248dae847ee865e7a2df42d45.sample"
+type="AudioStreamWAV"
+uid="uid://cc3btvudt00ia"
+path="res://.godot/imported/pickupCoin.wav-d4131a4248dae847ee865e7a2df42d45.sample"
 
 [deps]
 
 source_file="res://SFX/Sounds/pickupCoin.wav"
-dest_files=[ "res://.import/pickupCoin.wav-d4131a4248dae847ee865e7a2df42d45.sample" ]
+dest_files=["res://.godot/imported/pickupCoin.wav-d4131a4248dae847ee865e7a2df42d45.sample"]
 
 [params]
 

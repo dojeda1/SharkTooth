@@ -1,0 +1,10 @@
+res://default_env.tres
+res://Scenes/World.tscn
+res://Scenes/shark_theme.tres
+res://Scripts/State.gd
+res://Scripts/Tooth.gd
+res://Scripts/Camera2D.gd
+res://Scenes/Tooth.tscn
+res://Scripts/Cursor.gd
+res://Scripts/Shark.gd
+res://Scripts/World.gd

@@ -1,11 +1,11 @@
-extends Sprite
+extends Sprite2D
 
 
 # Declare member variables here. Examples:
 # var a = 2
 # var b = "text"
-export var ap_offset = 0
-onready var ap = $"%AnimationPlayer"
+@export var ap_offset = 0
+@onready var ap = $"%AnimationPlayer"
 
 
 # Called when the node enters the scene tree for the first time.

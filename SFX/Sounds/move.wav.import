@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/move.wav-3141ca4df14cf509769c0a792ac366d7.sample"
+type="AudioStreamWAV"
+uid="uid://j3ni6caabx1q"
+path="res://.godot/imported/move.wav-3141ca4df14cf509769c0a792ac366d7.sample"
 
 [deps]
 
 source_file="res://SFX/Sounds/move.wav"
-dest_files=[ "res://.import/move.wav-3141ca4df14cf509769c0a792ac366d7.sample" ]
+dest_files=["res://.godot/imported/move.wav-3141ca4df14cf509769c0a792ac366d7.sample"]
 
 [params]
 

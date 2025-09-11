@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/shark-song.wav-6df4bc0ed9b175b510d85cd008a84f8a.sample"
+type="AudioStreamWAV"
+uid="uid://dm8bgg1hvo6qf"
+path="res://.godot/imported/shark-song.wav-6df4bc0ed9b175b510d85cd008a84f8a.sample"
 
 [deps]
 
 source_file="res://SFX/Music/shark-song.wav"
-dest_files=[ "res://.import/shark-song.wav-6df4bc0ed9b175b510d85cd008a84f8a.sample" ]
+dest_files=["res://.godot/imported/shark-song.wav-6df4bc0ed9b175b510d85cd008a84f8a.sample"]
 
 [params]
 

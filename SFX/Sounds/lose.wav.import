@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/lose.wav-d7a339f8c2e7e761632e370a702d9047.sample"
+type="AudioStreamWAV"
+uid="uid://6t3w46eiv5o"
+path="res://.godot/imported/lose.wav-d7a339f8c2e7e761632e370a702d9047.sample"
 
 [deps]
 
 source_file="res://SFX/Sounds/lose.wav"
-dest_files=[ "res://.import/lose.wav-d7a339f8c2e7e761632e370a702d9047.sample" ]
+dest_files=["res://.godot/imported/lose.wav-d7a339f8c2e7e761632e370a702d9047.sample"]
 
 [params]
 

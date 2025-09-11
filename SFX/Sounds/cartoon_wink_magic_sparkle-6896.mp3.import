@@ -2,14 +2,18 @@
 
 importer="mp3"
 type="AudioStreamMP3"
-path="res://.import/cartoon_wink_magic_sparkle-6896.mp3-cb004eb197940d3eaaa4dddac6181d1b.mp3str"
+uid="uid://cj8t8t86us40p"
+path="res://.godot/imported/cartoon_wink_magic_sparkle-6896.mp3-cb004eb197940d3eaaa4dddac6181d1b.mp3str"
 
 [deps]
 
 source_file="res://SFX/Sounds/cartoon_wink_magic_sparkle-6896.mp3"
-dest_files=[ "res://.import/cartoon_wink_magic_sparkle-6896.mp3-cb004eb197940d3eaaa4dddac6181d1b.mp3str" ]
+dest_files=["res://.godot/imported/cartoon_wink_magic_sparkle-6896.mp3-cb004eb197940d3eaaa4dddac6181d1b.mp3str"]
 
 [params]
 
 loop=false
 loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,177 +1,162 @@
-[gd_scene load_steps=9 format=2]
+[gd_scene load_steps=9 format=3 uid="uid://c8h0y0tw53wvw"]
 
-[ext_resource path="res://Scenes/Shark.tscn" type="PackedScene" id=1]
-[ext_resource path="res://Scripts/World.gd" type="Script" id=2]
-[ext_resource path="res://Scenes/Cursor.tscn" type="PackedScene" id=3]
-[ext_resource path="res://Scenes/shark_theme.tres" type="Theme" id=4]
-[ext_resource path="res://Scenes/Wave.tscn" type="PackedScene" id=5]
-[ext_resource path="res://SFX/Sounds/lose.wav" type="AudioStream" id=6]
-[ext_resource path="res://Scenes/Camera2D.tscn" type="PackedScene" id=7]
-[ext_resource path="res://SFX/Sounds/aud_chomp.wav" type="AudioStream" id=8]
+[ext_resource type="PackedScene" path="res://Scenes/Shark.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cnmxgxtdtispe" path="res://Scripts/World.gd" id="2"]
+[ext_resource type="PackedScene" path="res://Scenes/Cursor.tscn" id="3"]
+[ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="4"]
+[ext_resource type="PackedScene" path="res://Scenes/Wave.tscn" id="5"]
+[ext_resource type="AudioStream" uid="uid://6t3w46eiv5o" path="res://SFX/Sounds/lose.wav" id="6"]
+[ext_resource type="PackedScene" path="res://Scenes/Camera2D.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://d1docdov2tomn" path="res://SFX/Sounds/aud_chomp.wav" id="8"]
 
 [node name="World" type="Node2D"]
-script = ExtResource( 2 )
+script = ExtResource("2")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
 [node name="Control" type="Control" parent="CanvasLayer"]
 unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
-__meta__ = {
-"_edit_lock_": true
-}
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control"]
+layout_mode = 0
 anchor_right = 1.0
-margin_left = 200.0
-margin_top = 100.0
-margin_right = -200.0
-margin_bottom = -50.0
+offset_left = 200.0
+offset_top = 100.0
+offset_right = -200.0
+offset_bottom = -50.0
 size_flags_horizontal = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/VBoxContainer"]
-margin_right = 624.0
-margin_bottom = 21.0
+layout_mode = 2
 
 [node name="Label" type="Label" parent="CanvasLayer/Control/VBoxContainer/HBoxContainer"]
-margin_right = 45.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
+layout_mode = 2
+theme = ExtResource("4")
 text = "Bill:"
 
 [node name="ScoreLabel" type="Label" parent="CanvasLayer/Control/VBoxContainer/HBoxContainer"]
 unique_name_in_owner = true
-margin_left = 49.0
-margin_right = 62.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
-custom_colors/font_color = Color( 0.356863, 0.65098, 0.458824, 1 )
+layout_mode = 2
+theme = ExtResource("4")
+theme_override_colors/font_color = Color(0.356863, 0.65098, 0.458824, 1)
 text = "0"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/Control/VBoxContainer"]
-margin_top = 25.0
-margin_right = 624.0
-margin_bottom = 46.0
+layout_mode = 2
 
 [node name="Label" type="Label" parent="CanvasLayer/Control/VBoxContainer/HBoxContainer2"]
-margin_right = 121.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
+layout_mode = 2
+theme = ExtResource("4")
 text = "Bad Teeth:"
 
 [node name="BadTeethLabel" type="Label" parent="CanvasLayer/Control/VBoxContainer/HBoxContainer2"]
 unique_name_in_owner = true
-margin_left = 125.0
-margin_right = 138.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
-custom_colors/font_color = Color( 0.8, 0.258824, 0.368627, 1 )
+layout_mode = 2
+theme = ExtResource("4")
+theme_override_colors/font_color = Color(0.8, 0.258824, 0.368627, 1)
 text = "0"
 
 [node name="MenuControl" type="Control" parent="CanvasLayer"]
 unique_name_in_owner = true
 visible = false
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_lock_": true
-}
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="DarkRect" type="ColorRect" parent="CanvasLayer/MenuControl"]
 unique_name_in_owner = true
 visible = false
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-color = Color( 0.223529, 0.0352941, 0.278431, 0.721569 )
+color = Color(0.223529, 0.0352941, 0.278431, 0.721569)
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/MenuControl"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 
 [node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/MenuControl"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_left = 200.0
-margin_top = 100.0
-margin_right = -200.0
-margin_bottom = -50.0
+offset_left = 200.0
+offset_top = 100.0
+offset_right = -200.0
+offset_bottom = -50.0
 size_flags_horizontal = 3
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/MenuControl/VBoxContainer2"]
-margin_right = 624.0
-margin_bottom = 21.0
+layout_mode = 2
 
 [node name="Label" type="Label" parent="CanvasLayer/MenuControl/VBoxContainer2/HBoxContainer3"]
-margin_right = 110.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
+layout_mode = 2
+theme = ExtResource("4")
 text = "Final Bill:"
 
 [node name="FinalScoreLabel" type="Label" parent="CanvasLayer/MenuControl/VBoxContainer2/HBoxContainer3"]
 unique_name_in_owner = true
-margin_left = 114.0
-margin_right = 127.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
-custom_colors/font_color = Color( 0.356863, 0.65098, 0.458824, 1 )
+layout_mode = 2
+theme = ExtResource("4")
+theme_override_colors/font_color = Color(0.356863, 0.65098, 0.458824, 1)
 text = "0"
 
 [node name="HBoxContainer4" type="HBoxContainer" parent="CanvasLayer/MenuControl/VBoxContainer2"]
-margin_top = 25.0
-margin_right = 624.0
-margin_bottom = 46.0
+layout_mode = 2
 
 [node name="Label" type="Label" parent="CanvasLayer/MenuControl/VBoxContainer2/HBoxContainer4"]
-margin_right = 139.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
+layout_mode = 2
+theme = ExtResource("4")
 text = "Highest Bill:"
 
 [node name="HighScoreLabel" type="Label" parent="CanvasLayer/MenuControl/VBoxContainer2/HBoxContainer4"]
 unique_name_in_owner = true
-margin_left = 143.0
-margin_right = 156.0
-margin_bottom = 21.0
-theme = ExtResource( 4 )
-custom_colors/font_color = Color( 0.356863, 0.65098, 0.458824, 1 )
+layout_mode = 2
+theme = ExtResource("4")
+theme_override_colors/font_color = Color(0.356863, 0.65098, 0.458824, 1)
 text = "0"
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MenuControl/VBoxContainer2"]
-margin_top = 50.0
-margin_right = 624.0
-margin_bottom = 77.0
+layout_mode = 2
 
 [node name="Button" type="Button" parent="CanvasLayer/MenuControl/VBoxContainer2/HBoxContainer"]
-margin_right = 134.0
-margin_bottom = 27.0
-theme = ExtResource( 4 )
+layout_mode = 2
+theme = ExtResource("4")
 text = "Play Again"
 flat = true
 
-[node name="Cursor" parent="CanvasLayer" instance=ExtResource( 3 )]
+[node name="Cursor" parent="CanvasLayer" instance=ExtResource("3")]
 unique_name_in_owner = true
 z_index = 4096
 
 [node name="Waves2" type="Node2D" parent="."]
 
-[node name="Wave" parent="Waves2" instance=ExtResource( 5 )]
-position = Vector2( -337, 14 )
+[node name="Wave" parent="Waves2" instance=ExtResource("5")]
+position = Vector2(-337, 14)
 ap_offset = 2
 
-[node name="Wave2" parent="Waves2" instance=ExtResource( 5 )]
-position = Vector2( -119, -95 )
-scale = Vector2( -1, 1 )
+[node name="Wave2" parent="Waves2" instance=ExtResource("5")]
+position = Vector2(-119, -95)
+scale = Vector2(-1, 1)
 ap_offset = 1
 
-[node name="Wave3" parent="Waves2" instance=ExtResource( 5 )]
-position = Vector2( 247, -71 )
+[node name="Wave3" parent="Waves2" instance=ExtResource("5")]
+position = Vector2(247, -71)
 ap_offset = 1
 
-[node name="Shark" parent="." instance=ExtResource( 1 )]
+[node name="Shark" parent="." instance=ExtResource("1")]
 
-[node name="Camera2D" parent="." instance=ExtResource( 7 )]
+[node name="Camera2D" parent="." instance=ExtResource("7")]
 
 [node name="RectTimer" type="Timer" parent="."]
 unique_name_in_owner = true
@@ -182,11 +167,11 @@ one_shot = true
 
 [node name="GameOverSFX" type="AudioStreamPlayer" parent="SFX"]
 unique_name_in_owner = true
-stream = ExtResource( 6 )
+stream = ExtResource("6")
 
 [node name="ChompSFX" type="AudioStreamPlayer" parent="SFX"]
 unique_name_in_owner = true
-stream = ExtResource( 8 )
+stream = ExtResource("8")
 volume_db = 10.0
 pitch_scale = 0.9
 

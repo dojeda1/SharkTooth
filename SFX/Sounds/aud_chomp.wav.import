@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/aud_chomp.wav-0f9ff1eea4a3b0f2f82b4313a53aec74.sample"
+type="AudioStreamWAV"
+uid="uid://d1docdov2tomn"
+path="res://.godot/imported/aud_chomp.wav-0f9ff1eea4a3b0f2f82b4313a53aec74.sample"
 
 [deps]
 
 source_file="res://SFX/Sounds/aud_chomp.wav"
-dest_files=[ "res://.import/aud_chomp.wav-0f9ff1eea4a3b0f2f82b4313a53aec74.sample" ]
+dest_files=["res://.godot/imported/aud_chomp.wav-0f9ff1eea4a3b0f2f82b4313a53aec74.sample"]
 
 [params]
 
