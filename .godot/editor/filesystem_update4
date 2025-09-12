@@ -1,10 +1,11 @@
 res://default_env.tres
-res://Scenes/Shark.tscn
+res://Scenes/CashFX.tscn
+res://Scenes/button_texture.tres
 res://Scenes/shark_theme.tres
-res://Scripts/Global.gd
+res://addons/silent_wolf/assets/themes/sw_theme.tres
 res://Scenes/World.tscn
 res://Scenes/Tooth.tscn
-res://Scripts/World.gd
-res://addons/silent_wolf/assets/themes/sw_theme.tres
+res://Scenes/Shark.tscn
 res://addons/silent_wolf/Scores/Leaderboard.tscn
-res://addons/silent_wolf/SilentWolf.gd
+res://addons/silent_wolf/Scores/ScoreItem.tscn
+res://Scripts/World.gd

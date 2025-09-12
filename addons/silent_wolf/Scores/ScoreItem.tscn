@@ -1,25 +1,47 @@
-[gd_scene format=3 uid="uid://2wy4d8d5av0l"]
+[gd_scene load_steps=3 format=3 uid="uid://2wy4d8d5av0l"]
+
+[ext_resource type="FontFile" uid="uid://bramn0pgwlr4o" path="res://Fonts/sharkmadeinjapan.ttf" id="1_jqdn1"]
+[ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="1_nikb1"]
 
 [node name="ScoreItem" type="Panel"]
-custom_minimum_size = Vector2(500, 50)
+custom_minimum_size = Vector2(0, 32)
+offset_right = 500.0
+offset_bottom = 32.0
 grow_horizontal = 0
 grow_vertical = 0
+size_flags_horizontal = 3
+theme = ExtResource("1_nikb1")
 
-[node name="PlayerName" type="RichTextLabel" parent="."]
-custom_minimum_size = Vector2(100, 25)
-layout_mode = 0
-offset_left = 8.0
-offset_right = 359.0
-offset_bottom = 50.0
-theme_override_font_sizes/normal_font_size = 32
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="PlayerName" type="RichTextLabel" parent="MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = ExtResource("1_jqdn1")
+theme_override_font_sizes/normal_font_size = 16
 text = "1. Godzilla"
+fit_content = true
+autowrap_mode = 0
 
-[node name="Score" type="Label" parent="."]
-layout_mode = 0
-offset_left = 359.0
-offset_top = 1.0
-offset_right = 485.0
-offset_bottom = 49.0
-theme_override_font_sizes/font_size = 32
+[node name="Score" type="Label" parent="MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("1_jqdn1")
+theme_override_font_sizes/font_size = 16
 text = "13"
 horizontal_alignment = 2

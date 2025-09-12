@@ -1,63 +1,105 @@
-[gd_scene load_steps=5 format=3 uid="uid://b2h8ok8yfc7wb"]
+[gd_scene load_steps=9 format=3 uid="uid://b2h8ok8yfc7wb"]
 
 [ext_resource type="Script" uid="uid://dtwa3bnp4ukw" path="res://addons/silent_wolf/Scores/Leaderboard.gd" id="1"]
 [ext_resource type="Theme" uid="uid://d2eakbmaefnt6" path="res://addons/silent_wolf/assets/themes/sw_theme.tres" id="2_ixaq4"]
+[ext_resource type="FontFile" uid="uid://bramn0pgwlr4o" path="res://Fonts/sharkmadeinjapan.ttf" id="3_7dnr8"]
 [ext_resource type="PackedScene" uid="uid://clllbf6am8qdf" path="res://addons/silent_wolf/common/SWButton.tscn" id="4"]
-
-[sub_resource type="Theme" id="Theme_j1gah"]
+[ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="5_jvj4b"]
+[ext_resource type="PackedScene" path="res://Scenes/Cursor.tscn" id="5_phk0k"]
+[ext_resource type="PackedScene" uid="uid://dibfr07x0phwh" path="res://Scenes/waves.tscn" id="6_1pj1v"]
+[ext_resource type="PackedScene" path="res://Scenes/Camera2D.tscn" id="7_5afxj"]
 
 [node name="Leaderboard" type="Node2D"]
 script = ExtResource("1")
 
-[node name="OldBoard" type="MarginContainer" parent="."]
-visible = false
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
 
-[node name="HighScores" type="TextureRect" parent="OldBoard"]
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OldBoard" type="MarginContainer" parent="CanvasLayer/Control"]
+visible = false
+layout_mode = 0
+
+[node name="HighScores" type="TextureRect" parent="CanvasLayer/Control/OldBoard"]
 layout_mode = 2
 
-[node name="Board" type="VBoxContainer" parent="."]
-offset_left = -180.0
-offset_top = -219.0
-offset_right = 1326.0
-offset_bottom = 848.0
+[node name="BoardMargin" type="MarginContainer" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Board" type="VBoxContainer" parent="CanvasLayer/Control/BoardMargin"]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme = ExtResource("2_ixaq4")
-theme_override_constants/separation = 48
+theme_override_constants/separation = 32
 alignment = 1
 
-[node name="TitleContainer" type="CenterContainer" parent="Board"]
+[node name="TitleContainer" type="CenterContainer" parent="CanvasLayer/Control/BoardMargin/Board"]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Board/TitleContainer"]
+[node name="Label" type="Label" parent="CanvasLayer/Control/BoardMargin/Board/TitleContainer"]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_7dnr8")
 theme_override_font_sizes/font_size = 72
 text = "Leaderboard"
 horizontal_alignment = 1
 
-[node name="MessageContainer" type="CenterContainer" parent="Board"]
+[node name="MessageContainer" type="CenterContainer" parent="CanvasLayer/Control/BoardMargin/Board"]
+unique_name_in_owner = true
 visible = false
 layout_mode = 2
 
-[node name="TextMessage" type="Label" parent="Board/MessageContainer"]
+[node name="TextMessage" type="Label" parent="CanvasLayer/Control/BoardMargin/Board/MessageContainer"]
+unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_7dnr8")
 theme_override_font_sizes/font_size = 36
 text = "Loading scores..."
 
-[node name="HighScores" type="CenterContainer" parent="Board"]
+[node name="ScoreMargin" type="MarginContainer" parent="CanvasLayer/Control/BoardMargin/Board"]
 layout_mode = 2
-theme = SubResource("Theme_j1gah")
+size_flags_vertical = 3
+theme_override_constants/margin_left = 256
+theme_override_constants/margin_right = 256
 
-[node name="ScoreItemContainer" type="VBoxContainer" parent="Board/HighScores"]
+[node name="HighScores" type="ScrollContainer" parent="CanvasLayer/Control/BoardMargin/Board/ScoreMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScoreItemContainer" type="VBoxContainer" parent="CanvasLayer/Control/BoardMargin/Board/ScoreMargin/HighScores"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButtonContainer" type="CenterContainer" parent="CanvasLayer/Control/BoardMargin/Board"]
 layout_mode = 2
 
-[node name="CloseButtonContainer" type="CenterContainer" parent="Board"]
+[node name="CloseButton" parent="CanvasLayer/Control/BoardMargin/Board/CloseButtonContainer" instance=ExtResource("4")]
 layout_mode = 2
-
-[node name="CloseButton" parent="Board/CloseButtonContainer" instance=ExtResource("4")]
-custom_minimum_size = Vector2(600, 80)
-layout_mode = 2
-theme_override_font_sizes/font_size = 32
+theme = ExtResource("5_jvj4b")
 text = "Close Leaderboard"
 
-[connection signal="pressed" from="Board/CloseButtonContainer/CloseButton" to="." method="_on_CloseButton_pressed"]
+[node name="Cursor" parent="CanvasLayer" instance=ExtResource("5_phk0k")]
+unique_name_in_owner = true
+z_index = 4096
+
+[node name="Waves" parent="." instance=ExtResource("6_1pj1v")]
+
+[node name="Camera2D" parent="." instance=ExtResource("7_5afxj")]
+
+[connection signal="pressed" from="CanvasLayer/Control/BoardMargin/Board/CloseButtonContainer/CloseButton" to="." method="_on_CloseButton_pressed"]

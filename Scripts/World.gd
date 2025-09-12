@@ -16,6 +16,10 @@ extends Node2D
 @onready var game_over_sfx = $"%GameOverSFX"
 @onready var chomp_sfx = $"%ChompSFX"
 @onready var line_edit: LineEdit = %LineEdit
+@onready var replay_container: CenterContainer = %ReplayContainer
+@onready var score_h_box: HBoxContainer = %ScoreHBox
+@onready var submit_button: Button = %SubmitButton
+@onready var submit_score_label: Label = %SubmitScoreLabel
 #@onready var high_scores: VBoxContainer = %HighScores
 
 
@@ -44,9 +48,17 @@ func _end_game():
 	rect_timer.start()
 	play_game_over_sfx()
 	final_score_label.text = "$" + str(State.score)
-	high_score_label.text = "$" + str(State.high_score)
+	high_score_label.text = "$" + str(int(State.high_score))
 	ui.visible = false
 	menu.visible = true
+	if State.score > 0:
+		score_h_box.visible = true
+		submit_score_label.visible = true
+		replay_container.visible = false
+	else:
+		score_h_box.visible = false
+		submit_score_label.visible = false
+		replay_container.visible = true
 
 func _add_cash(amount):
 	var cash = cash_fx.instantiate()
@@ -76,4 +88,12 @@ func _on_submit_button_pressed() -> void:
 		print("PRESSED:", new_name)
 		SilentWolf.Scores.save_score(new_name, State.score)
 		get_tree().change_scene_to_file("res://addons/silent_wolf/Scores/Leaderboard.tscn")
+	pass # Replace with function body.
+
+
+func _on_line_edit_text_changed(new_text: String) -> void:
+	if new_text == "":
+		submit_button.disabled = true
+	else:
+		submit_button.disabled = false
 	pass # Replace with function body.

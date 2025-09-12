@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://dax16sxrliom"]
+
+[ext_resource type="Texture2D" uid="uid://dmfliql53a0du" path="res://VFX/Sprites/button.png" id="1_1uq6i"]
+
+[resource]
+texture = ExtResource("1_1uq6i")
+texture_margin_left = 22.0
+texture_margin_top = 22.0
+texture_margin_right = 22.0
+texture_margin_bottom = 22.0

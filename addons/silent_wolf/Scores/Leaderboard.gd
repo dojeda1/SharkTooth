@@ -4,6 +4,11 @@ extends Node2D
 const ScoreItem = preload("ScoreItem.tscn")
 const SWLogger = preload("res://addons/silent_wolf/utils/SWLogger.gd")
 
+@onready var message_container: CenterContainer = %MessageContainer
+@onready var text_message: Label = %TextMessage
+@onready var score_item_container: VBoxContainer = %ScoreItemContainer
+
+
 var list_index = 0
 # Replace the leaderboard name if you're not using the default leaderboard
 var ld_name = "main"
@@ -87,28 +92,26 @@ func score_in_score_array(scores: Array, new_score: Dictionary) -> bool:
 func add_item(player_name: String, score_value: String) -> void:
 	var item = ScoreItem.instantiate()
 	list_index += 1
-	item.get_node("PlayerName").text = str(list_index) + str(". ") + player_name
-	item.get_node("Score").text = score_value
+	item.get_node("%PlayerName").text = str(list_index) + str(". ") + player_name
+	item.get_node("%Score").text = "$" + score_value
 	item.offset_top = list_index * 100
-	$"Board/HighScores/ScoreItemContainer".add_child(item)
+	score_item_container.add_child(item)
 
 
 func add_no_scores_message() -> void:
-	var item = $"Board/MessageContainer/TextMessage"
-	item.text = "No scores yet!"
-	$"Board/MessageContainer".show()
-	item.offset_top = 135
+	text_message.text = "No scores yet!"
+	message_container.show()
+	text_message.offset_top = 135
 
 
 func add_loading_scores_message() -> void:
-	var item = $"Board/MessageContainer/TextMessage"
-	item.text = "Loading scores..."
-	$"Board/MessageContainer".show()
-	item.offset_top = 135
+	text_message.text = "Loading scores..."
+	message_container.show()
+	text_message.offset_top = 135
 
 
 func hide_message() -> void:
-	$"Board/MessageContainer".hide()
+	message_container.hide()
 
 
 func clear_leaderboard() -> void:

@@ -1,10 +1,11 @@
-[gd_scene load_steps=9 format=3 uid="uid://c8h0y0tw53wvw"]
+[gd_scene load_steps=10 format=3 uid="uid://c8h0y0tw53wvw"]
 
 [ext_resource type="PackedScene" uid="uid://b8ypivb4i6b7u" path="res://Scenes/Shark.tscn" id="1"]
 [ext_resource type="Script" uid="uid://cnmxgxtdtispe" path="res://Scripts/World.gd" id="2"]
 [ext_resource type="PackedScene" path="res://Scenes/Cursor.tscn" id="3"]
 [ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="4"]
-[ext_resource type="PackedScene" path="res://Scenes/Wave.tscn" id="5"]
+[ext_resource type="FontFile" uid="uid://bramn0pgwlr4o" path="res://Fonts/sharkmadeinjapan.ttf" id="4_7yo87"]
+[ext_resource type="PackedScene" uid="uid://dibfr07x0phwh" path="res://Scenes/waves.tscn" id="4_q2d71"]
 [ext_resource type="AudioStream" uid="uid://6t3w46eiv5o" path="res://SFX/Sounds/lose.wav" id="6"]
 [ext_resource type="PackedScene" path="res://Scenes/Camera2D.tscn" id="7"]
 [ext_resource type="AudioStream" uid="uid://d1docdov2tomn" path="res://SFX/Sounds/aud_chomp.wav" id="8"]
@@ -31,9 +32,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 256
+theme_override_constants/margin_left = 200
 theme_override_constants/margin_top = 128
-theme_override_constants/margin_right = 268
+theme_override_constants/margin_right = 200
 theme_override_constants/margin_bottom = 128
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/GameControl/MarginContainer"]
@@ -82,6 +83,7 @@ grow_vertical = 2
 
 [node name="DarkRect" type="ColorRect" parent="CanvasLayer/MenuControl"]
 unique_name_in_owner = true
+visible = false
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -94,9 +96,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 256
+theme_override_constants/margin_left = 200
 theme_override_constants/margin_top = 128
-theme_override_constants/margin_right = 268
+theme_override_constants/margin_right = 200
 theme_override_constants/margin_bottom = 128
 
 [node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/MenuControl/MarginContainer2"]
@@ -124,7 +126,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/HBoxContainer4"]
 layout_mode = 2
 theme = ExtResource("4")
-text = "Highest Bill:"
+text = "Personal Best:"
 
 [node name="HighScoreLabel" type="Label" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/HBoxContainer4"]
 unique_name_in_owner = true
@@ -133,45 +135,51 @@ theme = ExtResource("4")
 theme_override_colors/font_color = Color(0.356863, 0.65098, 0.458824, 1)
 text = "0"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2"]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/margin_top = 32
+
+[node name="ReplayContainer" type="CenterContainer" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2"]
+unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Button" type="Button" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/HBoxContainer"]
+[node name="ReplayButton" type="Button" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ReplayContainer"]
 layout_mode = 2
 theme = ExtResource("4")
 text = "Play Again"
-flat = true
+
+[node name="SubmitScoreLabel" type="Label" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("4")
+theme_override_font_sizes/font_size = 24
+text = "Submit Score to Leaderboard"
+horizontal_alignment = 1
 
 [node name="ScoreHBox" type="HBoxContainer" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2"]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="LineEdit" type="LineEdit" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ScoreHBox"]
 unique_name_in_owner = true
 layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("4")
+theme_override_fonts/font = ExtResource("4_7yo87")
+theme_override_font_sizes/font_size = 32
 placeholder_text = "Name"
 
 [node name="SubmitButton" type="Button" parent="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ScoreHBox"]
+unique_name_in_owner = true
 layout_mode = 2
-text = "Add"
+theme = ExtResource("4")
+text = "Submit"
 
 [node name="Cursor" parent="CanvasLayer" instance=ExtResource("3")]
 unique_name_in_owner = true
 z_index = 4096
 
-[node name="Waves2" type="Node2D" parent="."]
-
-[node name="Wave" parent="Waves2" instance=ExtResource("5")]
-position = Vector2(-337, 14)
-ap_offset = 2
-
-[node name="Wave2" parent="Waves2" instance=ExtResource("5")]
-position = Vector2(-119, -95)
-scale = Vector2(-1, 1)
-ap_offset = 1
-
-[node name="Wave3" parent="Waves2" instance=ExtResource("5")]
-position = Vector2(247, -71)
-ap_offset = 1
+[node name="Waves" parent="." instance=ExtResource("4_q2d71")]
 
 [node name="Shark" parent="." instance=ExtResource("1")]
 
@@ -197,6 +205,7 @@ pitch_scale = 0.9
 [node name="ScoreFX" type="Node2D" parent="."]
 unique_name_in_owner = true
 
-[connection signal="pressed" from="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/HBoxContainer/Button" to="." method="_on_Button_pressed"]
+[connection signal="pressed" from="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ReplayContainer/ReplayButton" to="." method="_on_Button_pressed"]
+[connection signal="text_changed" from="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ScoreHBox/LineEdit" to="." method="_on_line_edit_text_changed"]
 [connection signal="pressed" from="CanvasLayer/MenuControl/MarginContainer2/VBoxContainer2/ScoreHBox/SubmitButton" to="." method="_on_submit_button_pressed"]
 [connection signal="timeout" from="RectTimer" to="." method="_on_RectTimer_timeout"]

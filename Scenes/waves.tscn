@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://dibfr07x0phwh"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Wave.tscn" id="1_rqboq"]
+
+[node name="Waves" type="Node2D"]
+
+[node name="Wave" parent="." instance=ExtResource("1_rqboq")]
+position = Vector2(-337, 14)
+ap_offset = 2
+
+[node name="Wave2" parent="." instance=ExtResource("1_rqboq")]
+position = Vector2(-119, -95)
+scale = Vector2(-1, 1)
+ap_offset = 1
+
+[node name="Wave3" parent="." instance=ExtResource("1_rqboq")]
+position = Vector2(247, -71)
+ap_offset = 1

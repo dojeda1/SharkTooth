@@ -1,51 +1,59 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=3 uid="uid://c07cj7k8yw1x7"]
 
-[ext_resource path="res://Scenes/shark_theme.tres" type="Theme" id=1]
-[ext_resource path="res://Scripts/CashFX.gd" type="Script" id=2]
+[ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="1"]
+[ext_resource type="Script" uid="uid://cl4bkjiq8nb08" path="res://Scripts/CashFX.gd" id="2"]
 
-[sub_resource type="Animation" id=1]
+[sub_resource type="Animation" id="1"]
 resource_name = "rise"
 tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
 tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
 tracks/0/keys = {
-"times": PackedFloat32Array( 1 ),
-"transitions": PackedFloat32Array( 1 ),
-"values": [ {
-"args": [  ],
-"method": "queue_free"
-} ]
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
 }
 tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
 tracks/1/path = NodePath("Node2D/Label:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
 tracks/1/keys = {
-"times": PackedFloat32Array( 0, 0.6, 1 ),
-"transitions": PackedFloat32Array( 1, 1, 1 ),
+"times": PackedFloat32Array(0, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [ Vector2( 0, 0 ), Vector2( 0, -40 ), Vector2( 0, -50 ) ]
+"values": [Vector2(0, 0), Vector2(0, -40), Vector2(0, -50)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c1iih"]
+_data = {
+&"rise": SubResource("1")
 }
 
 [node name="CashFX" type="Node2D"]
-script = ExtResource( 2 )
+script = ExtResource("2")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true
-anims/rise = SubResource( 1 )
+libraries = {
+&"": SubResource("AnimationLibrary_c1iih")
+}
 
 [node name="Node2D" type="Node2D" parent="."]
-position = Vector2( -30, -25 )
+position = Vector2(-30, -25)
 
 [node name="Label" type="Label" parent="Node2D"]
 unique_name_in_owner = true
 offset_right = 59.0
 offset_bottom = 21.0
-theme = ExtResource( 1 )
-theme_override_colors/font_color = Color( 0.356863, 0.65098, 0.458824, 1 )
+theme = ExtResource("1")
+theme_override_colors/font_color = Color(0.356863, 0.65098, 0.458824, 1)
+theme_override_font_sizes/font_size = 16
 text = "+$100"
