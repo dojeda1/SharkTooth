@@ -9,6 +9,7 @@ var pulling_teeth = false
 
 var score = 0
 var high_score = 0
+var player_name = ""
 
 signal bad_teeth_updated(num)
 signal add_cash(num)
@@ -62,7 +63,7 @@ func save_game_data():
 	#var save_file = File.new()
 	var save_file = FileAccess.open(save_path, FileAccess.WRITE) 
 	#save_file.open(save_path, File.WRITE)
-	var new_data = JSON.stringify({"high_score": high_score})
+	var new_data = JSON.stringify({"high_score": high_score, "player_name": player_name})
 	print(new_data)
 	save_file.store_line(new_data)
 	save_file.close()
@@ -79,7 +80,14 @@ func load_game_data():
 	var test_json_conv = JSON.new()
 	test_json_conv.parse(load_file.get_line())
 	var node_data = test_json_conv.get_data()
-	high_score = node_data["high_score"]
+	if "high_score" in node_data:
+		high_score = node_data["high_score"]
+	else:
+		high_score = 0
+	if "player_name" in node_data:
+		player_name = node_data["player_name"]
+	else:
+		player_name = ""
 	load_file.close()
 	pass
 

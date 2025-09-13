@@ -8,3 +8,5 @@ res://Scenes/Tooth.tscn
 res://Scenes/Shark.tscn
 res://addons/silent_wolf/Scores/Leaderboard.tscn
 res://addons/silent_wolf/Scores/ScoreItem.tscn
+res://Scripts/State.gd
+res://Scripts/World.gd

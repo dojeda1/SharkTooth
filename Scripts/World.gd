@@ -55,6 +55,8 @@ func _end_game():
 		score_h_box.visible = true
 		submit_score_label.visible = true
 		replay_container.visible = false
+		line_edit.text = State.player_name
+		check_disabled(line_edit.text)
 	else:
 		score_h_box.visible = false
 		submit_score_label.visible = false
@@ -71,6 +73,12 @@ func _add_cash(amount):
 func play_game_over_sfx():
 	game_over_sfx.play()
 
+func check_disabled(new_text):
+	if new_text == "":
+		submit_button.disabled = true
+	else:
+		submit_button.disabled = false
+
 func _on_Button_pressed():
 	reload()
 	pass # Replace with function body.
@@ -85,6 +93,8 @@ func _on_RectTimer_timeout():
 func _on_submit_button_pressed() -> void:
 	var new_name = line_edit.text
 	if new_name != "":
+		State.player_name = new_name
+		State.save_game_data()
 		print("PRESSED:", new_name)
 		SilentWolf.Scores.save_score(new_name, State.score)
 		get_tree().change_scene_to_file("res://addons/silent_wolf/Scores/Leaderboard.tscn")
@@ -92,8 +102,5 @@ func _on_submit_button_pressed() -> void:
 
 
 func _on_line_edit_text_changed(new_text: String) -> void:
-	if new_text == "":
-		submit_button.disabled = true
-	else:
-		submit_button.disabled = false
+	check_disabled(new_text)
 	pass # Replace with function body.
