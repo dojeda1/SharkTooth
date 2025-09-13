@@ -67,8 +67,9 @@ func _end_game():
 func _add_cash(amount):
 	var cash = cash_fx.instantiate()
 	cash.update_text(amount)
-	var pos = cursor.position - (get_viewport_rect().size/2)
-	cash.position = pos
+	#var pos = cursor.position - (get_viewport_rect().size/2)
+	var brush = get_tree().get_first_node_in_group("tooth_brush")
+	cash.position = brush.position
 	print("cash:", cash.global_position)
 	score_fx.add_child(cash)
 

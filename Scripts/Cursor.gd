@@ -9,7 +9,6 @@ var is_active = false
 @onready var sprite = $"%Sprite2D"
 var brush_tex = preload("res://VFX/Sprites/brush-Sheet.png")
 var forceps_tex = preload("res://VFX/Sprites/forceps-Sheet.png")
-var target_tooth
 
 signal entered_tooth
 
@@ -40,6 +39,5 @@ func _tooth_check(dead):
 
 
 func _on_area_entered(area: Area2D) -> void:
-	target_tooth
 	emit_signal("entered_tooth", area)
 	pass # Replace with function body.
