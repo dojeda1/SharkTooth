@@ -29,11 +29,14 @@ var is_active = false
 @onready var rot_sfx = $"%RotSFX"
 @onready var die_sfx = $"%DieSFX"
 @onready var sparkle_sfx = $"%SparkleSFX"
+var brush
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	ap.play(state)
 	sparkle_idle()
+	brush = get_tree().get_first_node_in_group("tooth_brush")
+	#brush.entered_tooth.connect(find_tooth)
 	if start_hidden:
 		self.visible = false
 	if state != 'empty':
@@ -248,12 +251,12 @@ func _on_Tooth_input_event(_viewport, event, _shape_idx):
 		stop_brush_sfx()
 		reset_tooth()
 
-func _on_Tooth_mouse_exited():
-	stop_brush_sfx()
-	if is_active:
-		is_active = false
-		reset_tooth()
-	pass # Replace with function body.
+#func _on_Tooth_mouse_exited():
+	#stop_brush_sfx()
+	#if is_active:
+		#is_active = false
+		#reset_tooth()
+	#pass # Replace with function body.
 
 
 func _on_RotTimer_timeout():
@@ -285,7 +288,33 @@ func _on_DelayTimer_timeout():
 	pass # Replace with function body.
 
 
-func _on_Tooth_mouse_entered():
+#func _on_Tooth_mouse_entered():
+	#if state != "empty":
+		#State.emit_tooth_check(is_dead)
+	#pass # Replace with function body.
+
+#func find_tooth(area):
+	#if area != self:
+		#if is_active:
+			#is_active = false
+			#stop_brush_sfx()
+			#reset_tooth()
+
+func _on_area_entered(area: Area2D) -> void:
+	print("entered tooth")
 	if state != "empty":
 		State.emit_tooth_check(is_dead)
+	if area.is_active:
+		is_active = true
+		rot_timer.stop()
+		attempt_clean()
+	pass # Replace with function body.
+
+
+func _on_area_exited(_area: Area2D) -> void:
+	print("exited tooth")
+	if is_active:
+		is_active = false
+		stop_brush_sfx()
+		reset_tooth()
 	pass # Replace with function body.

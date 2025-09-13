@@ -5,9 +5,9 @@
 [ext_resource type="FontFile" uid="uid://bramn0pgwlr4o" path="res://Fonts/sharkmadeinjapan.ttf" id="3_7dnr8"]
 [ext_resource type="PackedScene" uid="uid://clllbf6am8qdf" path="res://addons/silent_wolf/common/SWButton.tscn" id="4"]
 [ext_resource type="Theme" uid="uid://cdsww2ogn3eca" path="res://Scenes/shark_theme.tres" id="5_jvj4b"]
-[ext_resource type="PackedScene" path="res://Scenes/Cursor.tscn" id="5_phk0k"]
 [ext_resource type="PackedScene" uid="uid://dibfr07x0phwh" path="res://Scenes/waves.tscn" id="6_1pj1v"]
 [ext_resource type="PackedScene" path="res://Scenes/Camera2D.tscn" id="7_5afxj"]
+[ext_resource type="PackedScene" path="res://Scenes/Wave.tscn" id="7_jvj4b"]
 
 [node name="Leaderboard" type="Node2D"]
 script = ExtResource("1")
@@ -94,11 +94,22 @@ layout_mode = 2
 theme = ExtResource("5_jvj4b")
 text = "Close Leaderboard"
 
-[node name="Cursor" parent="CanvasLayer" instance=ExtResource("5_phk0k")]
-unique_name_in_owner = true
-z_index = 4096
-
 [node name="Waves" parent="." instance=ExtResource("6_1pj1v")]
+
+[node name="Waves2" type="Node2D" parent="."]
+position = Vector2(0, -320)
+
+[node name="Wave" parent="Waves2" instance=ExtResource("7_jvj4b")]
+position = Vector2(-168, 480)
+
+[node name="Wave2" parent="Waves2" instance=ExtResource("7_jvj4b")]
+position = Vector2(1, 488)
+scale = Vector2(-1, 1)
+ap_offset = 1
+
+[node name="Wave3" parent="Waves2" instance=ExtResource("7_jvj4b")]
+position = Vector2(182, 479)
+ap_offset = 2
 
 [node name="Camera2D" parent="." instance=ExtResource("7_5afxj")]
 

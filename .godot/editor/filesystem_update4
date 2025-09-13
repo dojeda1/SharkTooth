@@ -10,3 +10,8 @@ res://addons/silent_wolf/Scores/Leaderboard.tscn
 res://addons/silent_wolf/Scores/ScoreItem.tscn
 res://Scripts/State.gd
 res://Scripts/World.gd
+res://Scenes/Cursor.tscn
+res://Scripts/Tooth.gd
+res://Scripts/Cursor.gd
+res://Scripts/Shark.gd
+res://Scenes/waves.tscn

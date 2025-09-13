@@ -13,11 +13,14 @@ extends Node2D
 func _ready():
 	State.connect("bad_teeth_updated", Callable(self, "_bad_teeth_updated"))
 	State.connect("pulling", Callable(self, "_pulling"))
-	ap.play("idle")
+	ap.play("enter")
 	idle()
 	choose_anger()
 	anger_ap.play("calm")
 	pass # Replace with function body.
+
+func end_enter():
+	ap.play("idle")
 
 func idle():
 	eyes_ap.play("idle")

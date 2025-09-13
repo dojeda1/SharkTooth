@@ -29,6 +29,7 @@ const cash_fx = preload("res://Scenes/CashFX.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	State.reset()
 	State.connect("end_game", Callable(self, "_end_game"))
 	State.connect("add_cash", Callable(self, "_add_cash"))
@@ -45,6 +46,7 @@ func reload():
 	get_tree().reload_current_scene()
 
 func _end_game():
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	rect_timer.start()
 	play_game_over_sfx()
 	final_score_label.text = "$" + str(State.score)

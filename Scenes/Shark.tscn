@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://b8ypivb4i6b7u"]
+[gd_scene load_steps=25 format=3 uid="uid://b8ypivb4i6b7u"]
 
 [ext_resource type="Script" uid="uid://cdmnwvshn03nw" path="res://Scripts/Shark.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://cgsq3ejse7u8c" path="res://VFX/Sprites/fin-Sheet.png" id="2"]
@@ -17,7 +17,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/AngerSprite1:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/AngerSprite1:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -29,7 +29,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/AngerSprite2:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/AngerSprite2:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -41,7 +41,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("../Body/AngerSprite3:frame")
+tracks/2/path = NodePath("../SpriteMask/Body/AngerSprite3:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -58,7 +58,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/AngerSprite1:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/AngerSprite1:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -70,7 +70,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/AngerSprite2:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/AngerSprite2:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -82,7 +82,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("../Body/AngerSprite3:frame")
+tracks/2/path = NodePath("../SpriteMask/Body/AngerSprite3:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -99,7 +99,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/AngerSprite1:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/AngerSprite1:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -111,7 +111,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/AngerSprite2:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/AngerSprite2:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -123,7 +123,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("../Body/AngerSprite3:frame")
+tracks/2/path = NodePath("../SpriteMask/Body/AngerSprite3:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -138,7 +138,7 @@ resource_name = "calm"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/AngerSprite1:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/AngerSprite1:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -150,7 +150,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/AngerSprite2:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/AngerSprite2:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -162,7 +162,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("../Body/AngerSprite3:frame")
+tracks/2/path = NodePath("../SpriteMask/Body/AngerSprite3:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -187,7 +187,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/EyeLeftSprite:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/EyeLeftSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -199,7 +199,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/EyeRightSprite:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/EyeRightSprite:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -216,7 +216,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/EyeLeftSprite:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/EyeLeftSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -228,7 +228,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/EyeRightSprite:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/EyeRightSprite:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -245,7 +245,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/EyeLeftSprite:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/EyeLeftSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -257,7 +257,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/EyeRightSprite:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/EyeRightSprite:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -274,7 +274,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Body/EyeLeftSprite:frame")
+tracks/0/path = NodePath("../SpriteMask/Body/EyeLeftSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -286,7 +286,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("../Body/EyeRightSprite:frame")
+tracks/1/path = NodePath("../SpriteMask/Body/EyeRightSprite:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -323,7 +323,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Body:position")
+tracks/1/path = NodePath("SpriteMask/Body:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -335,7 +335,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("Body/FinLeftSprite:frame")
+tracks/2/path = NodePath("SpriteMask/Body/FinLeftSprite:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -347,7 +347,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Body/FinRightSprite:frame")
+tracks/3/path = NodePath("SpriteMask/Body/FinRightSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -357,10 +357,85 @@ tracks/3/keys = {
 "values": [0, 1, 2, 1]
 }
 
+[sub_resource type="Animation" id="Animation_52y2h"]
+resource_name = "enter"
+length = 0.4
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpriteMask/Body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 400), Vector2(0, -8), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpriteMask/Body:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.9, 1), Vector2(0.9, 1), Vector2(1, 1)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"end_enter"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_2gvj3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpriteMask/Body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpriteMask/Body:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_kcubp"]
 _data = {
+&"RESET": SubResource("Animation_2gvj3"),
+&"enter": SubResource("Animation_52y2h"),
 &"idle": SubResource("1")
 }
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_52y2h"]
+size = Vector2(600, 400)
 
 [node name="Shark" type="Node2D"]
 script = ExtResource("1")
@@ -385,135 +460,140 @@ libraries = {
 &"": SubResource("AnimationLibrary_kcubp")
 }
 
-[node name="Body" type="Node2D" parent="."]
+[node name="SpriteMask" type="Sprite2D" parent="."]
+clip_children = 1
+texture = SubResource("PlaceholderTexture2D_52y2h")
+offset = Vector2(0, -26)
 
-[node name="FinLeftSprite" type="Sprite2D" parent="Body"]
+[node name="Body" type="Node2D" parent="SpriteMask"]
+
+[node name="FinLeftSprite" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(-160, 135)
 texture = ExtResource("2")
 hframes = 3
 
-[node name="FinRightSprite" type="Sprite2D" parent="Body"]
+[node name="FinRightSprite" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(160, 135)
 scale = Vector2(-1, 1)
 texture = ExtResource("2")
 hframes = 3
 
-[node name="SharkSprite" type="Sprite2D" parent="Body"]
+[node name="SharkSprite" type="Sprite2D" parent="SpriteMask/Body"]
 texture = ExtResource("6")
 
-[node name="EyeLeftSprite" type="Sprite2D" parent="Body"]
+[node name="EyeLeftSprite" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(-84, -89)
 texture = ExtResource("7")
 hframes = 4
 
-[node name="EyeRightSprite" type="Sprite2D" parent="Body"]
+[node name="EyeRightSprite" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(84, -89)
 texture = ExtResource("5")
 hframes = 4
 
-[node name="AngerSprite1" type="Sprite2D" parent="Body"]
+[node name="AngerSprite1" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(87, -121)
 texture = ExtResource("8")
 hframes = 3
 frame = 2
 
-[node name="AngerSprite2" type="Sprite2D" parent="Body"]
+[node name="AngerSprite2" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(-117, -66)
 texture = ExtResource("8")
 hframes = 3
 frame = 2
 
-[node name="AngerSprite3" type="Sprite2D" parent="Body"]
+[node name="AngerSprite3" type="Sprite2D" parent="SpriteMask/Body"]
 position = Vector2(123, -50)
 texture = ExtResource("8")
 hframes = 3
 
-[node name="Teeth" type="Node2D" parent="Body"]
+[node name="Teeth" type="Node2D" parent="SpriteMask/Body"]
 
-[node name="Tooth" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-94, 66)
 delay = 60
 
-[node name="Tooth2" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth2" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-70, 88)
 state = "dirty_2"
 
-[node name="Tooth3" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth3" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-42, 100)
 
-[node name="Tooth4" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth4" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-14, 109)
 
-[node name="Tooth5" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth5" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(16, 109)
 delay = 30
 
-[node name="Tooth6" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth6" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(45, 103)
 
-[node name="Tooth7" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth7" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(72, 89)
 
-[node name="Tooth8" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth8" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(95, 70)
 
-[node name="Tooth9" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth9" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-92, 3)
 scale = Vector2(1, -1)
 
-[node name="Tooth10" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth10" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-70, -15)
 scale = Vector2(1, -1)
 
-[node name="Tooth11" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth11" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-45, -31)
 scale = Vector2(1, -1)
 delay = 15
 
-[node name="Tooth12" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth12" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-17, -39)
 scale = Vector2(1, -1)
 
-[node name="Tooth13" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth13" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(14, -39)
 scale = Vector2(1, -1)
 
-[node name="Tooth14" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth14" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(41, -29)
 scale = Vector2(1, -1)
 state = "dirty_1"
 
-[node name="Tooth15" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth15" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(68, -21)
 scale = Vector2(1, -1)
 
-[node name="Tooth16" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth16" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(92, 0)
 scale = Vector2(1, -1)
 delay = 45
 
-[node name="Tooth17" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth17" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(111, 28)
 rotation = -0.302825
 scale = Vector2(1, -1)
 delay = 120
 start_hidden = true
 
-[node name="Tooth18" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth18" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-111, 30)
 rotation = 0.18596
 scale = Vector2(1, -1)
 delay = 180
 start_hidden = true
 
-[node name="Tooth19" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth19" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(-26, -8)
 rotation = -0.468034
 scale = Vector2(1, -1)
 delay = 240
 start_hidden = true
 
-[node name="Tooth20" parent="Body/Teeth" instance=ExtResource("4")]
+[node name="Tooth20" parent="SpriteMask/Body/Teeth" instance=ExtResource("4")]
 position = Vector2(66, -49)
 rotation = -7.99218
 scale = Vector2(1, -1)

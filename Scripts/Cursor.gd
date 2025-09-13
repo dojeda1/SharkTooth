@@ -9,11 +9,12 @@ var is_active = false
 @onready var sprite = $"%Sprite2D"
 var brush_tex = preload("res://VFX/Sprites/brush-Sheet.png")
 var forceps_tex = preload("res://VFX/Sprites/forceps-Sheet.png")
+var target_tooth
 
+signal entered_tooth
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	State.connect("tooth_check", Callable(self, "_tooth_check"))
 	ap.play("idle")
 	pass # Replace with function body.
@@ -36,3 +37,9 @@ func _tooth_check(dead):
 		sprite.texture = forceps_tex
 	else:
 		sprite.texture = brush_tex
+
+
+func _on_area_entered(area: Area2D) -> void:
+	target_tooth
+	emit_signal("entered_tooth", area)
+	pass # Replace with function body.
